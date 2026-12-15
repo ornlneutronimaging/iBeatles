@@ -7,7 +7,6 @@ from pathlib import Path
 
 from ibeatles.app.cli import main as cli_main
 from ibeatles.deprecation import warn_deprecated
-from ibeatles.ibeatles import main as gui_main
 
 
 def main():
@@ -25,6 +24,9 @@ def main():
             sys.exit(1)
         cli_main(args.config, args.log)
     else:
+        # GUI modules need a display at import.
+        from ibeatles.ibeatles import main as gui_main
+
         gui_main(sys.argv)
 
 

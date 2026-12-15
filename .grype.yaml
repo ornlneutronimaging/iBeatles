@@ -6,8 +6,7 @@
 ignore:
   # CPython 3.12.13 is the newest conda-forge 3.12 build today (2026-06-11);
   # these advisories are fixed upstream but no packaged fix is installable in
-  # the 3.12 line. Remove entries as conda-forge ships newer patch releases
-  # (the monthly lockfile-update workflow will pick them up).
+  # the 3.12 line. Remove entries as conda-forge ships newer patch releases.
   - vulnerability: CVE-2024-3220
     package:
       name: python
@@ -107,9 +106,8 @@ ignore:
   # jupyter/jsonschema -> referencing -> rpds-py). grype catalogs it from the
   # compiled binary, but it is not fixable from this repo — it needs an upstream
   # conda-forge rebuild of rpds-py against pyo3 >= 0.29.0 (the first patched
-  # version). Remove both once that lands (the lockfile-update workflow will pick
-  # it up). The same advisories were fixed directly in the group's own Rust repos
-  # (NEREIDS/bm3dornl).
+  # version). Remove both once that lands. The same advisories were fixed
+  # directly in the group's own Rust repos (NEREIDS/bm3dornl).
   - vulnerability: GHSA-36hh-v3qg-5jq4 # HIGH: pyo3 OOB read in nth/nth_back for PyList/PyTuple
     package:
       name: pyo3
