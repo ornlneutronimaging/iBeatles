@@ -1,4 +1,7 @@
 # iBeatles
+
+> **Deprecated:** iBeatles is no longer maintained and this repository is archived. For Bragg edge analysis at VENUS, use iBEAMS, the VENUS online Bragg edge platform. iBeatles 2.0, a new version, is in development. Released versions stay on PyPI and conda.
+
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](http://opensource.org/licenses/MIT)
 [![DOI](https://zenodo.org/badge/67521112.svg)](https://zenodo.org/badge/latestdoi/67521112)
 
