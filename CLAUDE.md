@@ -6,8 +6,7 @@ users — see Working rules below.**
 
 ## Names
 
-- PyPI/conda package: `ibeatles` (conda channel: `neutronimaging`, dev label
-  auto-published from `next`)
+- PyPI/conda package: `ibeatles` (conda channel: `neutronimaging`)
 - Python module: `ibeatles` (src layout); entry point `ibeatles`
   (`--no-gui` for the headless CLI)
 - GitHub repo: `iBeatles`
@@ -42,10 +41,8 @@ Pixi-managed — run everything through `pixi run`.
 
 ## Delivery
 
-- push to `next` → dev-conda-publish.yaml builds + uploads the dev conda
-  package, then (and only then) triggers the GitLab pipeline that deploys
-  to the analysis cluster (the ordering is deliberate — a duplicate
-  unordered trigger was removed in #416)
+- push to `next` → unit tests and a packaging smoke build only; nothing is
+  published or deployed
 - tags `v*` → publish.yaml: conda to neutronimaging + PyPI trusted
   publishing + GitHub release
 
@@ -59,5 +56,4 @@ Pixi-managed — run everything through `pixi run`.
   unverified; do not add more
 - Known deferred items: shipped config.json `debugging: true` +
   developer-path probe (fix queued for the CIS-tested batch), boa →
-  rattler/pixi-build migration, lockfile-update PRs need a PAT to
-  trigger CI
+  rattler/pixi-build migration

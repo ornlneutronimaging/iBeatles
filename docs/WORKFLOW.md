@@ -1,5 +1,7 @@
 # iBeatles workflow
 
+> **Deprecated:** iBeatles is no longer maintained; see the [README](../README.md).
+
 What the PyQt iBeatles application does, stage by stage: what the user selects,
 what is computed, what is written, and how each stage hands off to the next.
 Every stage is described in the same shape, so the document can serve as a

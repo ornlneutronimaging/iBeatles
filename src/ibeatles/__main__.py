@@ -6,10 +6,12 @@ import sys
 from pathlib import Path
 
 from ibeatles.app.cli import main as cli_main
+from ibeatles.deprecation import warn_deprecated
 from ibeatles.ibeatles import main as gui_main
 
 
 def main():
+    warn_deprecated()
     parser = argparse.ArgumentParser(description="iBeatles - Bragg Edge Analysis Tool")
     parser.add_argument("--no-gui", action="store_true", help="Run in CLI mode")
     parser.add_argument("config", nargs="?", help="Path to the configuration file for CLI mode")

@@ -35,6 +35,7 @@ from ibeatles.all_steps.material import (
 from ibeatles.app.presenters.time_spectra_presenter import TimeSpectraPresenter
 from ibeatles.binning.binning_launcher import BinningLauncher
 from ibeatles.config_handler import ConfigHandler
+from ibeatles.deprecation import DEPRECATION_MESSAGE
 from ibeatles.fitting import FittingKeys
 from ibeatles.fitting.fitting_launcher import FittingLauncher
 from ibeatles.fitting.kropff import KropffThresholdFinder
@@ -72,6 +73,7 @@ from ibeatles.utilities.retrieve_data_infos import (
     RetrieveGeneralFileInfos,
 )
 from ibeatles.utilities.roi_editor import RoiEditor
+from ibeatles.utilities.status_message_config import StatusMessageStatus, show_status_message
 
 warnings.filterwarnings("ignore")
 
@@ -1151,6 +1153,11 @@ def main(args):
 
     application = MainWindow()
     application.show()
+    show_status_message(
+        parent=application,
+        message=DEPRECATION_MESSAGE,
+        status=StatusMessageStatus.warning,
+    )
     # sys.exit(app.exec_())
     app.exec_()
 

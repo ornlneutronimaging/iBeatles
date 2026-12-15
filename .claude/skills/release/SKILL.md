@@ -24,10 +24,6 @@ right, cuts the tag, and verifies CI published all three artifacts.
 > real data BEFORE it was merged/promoted (CLAUDE.md "Working rules"). Do not cut a release
 > tag on an unvalidated load-bearing change. CI-green is not sufficient for these.
 
-> ℹ️ **Release (tags) is NOT the dev-deploy (next) path.** Pushing to `next` triggers
-> `dev-conda-publish.yaml` (dev-label conda + the GitLab cluster deploy). That is the DEV
-> path. This skill is the tagged RELEASE path (`publish.yaml`). Keep them separate.
-
 ## Arguments
 - **No argument:** show the latest tag, propose the next version (default: patch bump),
   confirm the choice with the user before tagging.
