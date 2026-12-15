@@ -41,8 +41,8 @@ Pixi-managed — run everything through `pixi run`.
 
 ## Delivery
 
-- push to `next` → unit tests and a packaging smoke build only; nothing is
-  published or deployed
+- push to `next` → unit tests, the dependency scan and a packaging smoke
+  build; nothing is published or deployed
 - tags `v*` → publish.yaml: conda to neutronimaging + PyPI trusted
   publishing + GitHub release
 
